@@ -2,7 +2,7 @@
   "name": "Iron Bridge — Tactical Crowd Runner",
   "short_name": "Iron Bridge",
   "description": "Recluta tropas, mejora tu arsenal infinito y cruza el puente en 3D.",
-  "start_url": "./index%20(1).html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
