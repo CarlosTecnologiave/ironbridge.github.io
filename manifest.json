@@ -1,0 +1,32 @@
+{
+  "name": "Iron Bridge — Tactical Crowd Runner",
+  "short_name": "Iron Bridge",
+  "description": "Recluta tropas, mejora tu arsenal infinito y cruza el puente en 3D.",
+  "start_url": "./index%20(1).html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0F1115",
+  "theme_color": "#0F1115",
+  "categories": ["games", "action"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
